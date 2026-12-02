@@ -52,7 +52,8 @@ ENV TOPIC_EMBEDDINGS_MODEL="all-mpnet-base-v2"
 # libc6 and libc-bin are upgraded to fix CVE-2026-18374, CVE-2026-84243, CVE-2026-8674,
 # CVE-2026-86805, CVE-2026-95818 and CVE-2026-97399
 RUN apt-get update && \
-    apt-get install -y python3 ca-certificates zlib1g libpcre2-8-0 apt libapt-pkg6.0t64 perl-base libc6 libc-bin
+    apt-get install -y python3 ca-certificates zlib1g libpcre2-8-0 apt libapt-pkg6.0t64 perl-base libc6 libc-bin \
+        libexpat1 libsqlite3-0 python3.12 python3.12-minimal libpython3.12-minimal libpython3.12-stdlib
 
 WORKDIR /app
 

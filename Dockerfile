@@ -51,12 +51,6 @@ ENV TOPIC_EMBEDDINGS_MODEL="all-mpnet-base-v2"
 # perl-base is upgraded to fix CVE-2026-82560
 # libc6 and libc-bin are upgraded to fix CVE-2026-18374, CVE-2026-84243, CVE-2026-8674,
 # CVE-2026-86805, CVE-2026-95818 and CVE-2026-97399
-# libexpat1 is upgraded to fix CVE-2026-137992, CVE-2026-134703, CVE-2026-128241, CVE-2026-124317,
-# CVE-2026-117610, CVE-2026-118370, CVE-2026-115506, CVE-2026-113351, CVE-2026-77214,
-# CVE-2026-102633, CVE-2026-93990 and USN-9276-1
-# libsqlite3-0 is upgraded to fix CVE-2026-119371, CVE-2026-119373, CVE-2026-119374 and CVE-2026-119375
-# python3.12 packages are upgraded to fix CVE-2026-115557, CVE-2026-19445, CVE-2026-19553,
-# CVE-2026-82049, CVE-2026-11940, CVE-2026-11972, CVE-2026-7210 and USN-9293-1
 RUN apt-get update && \
     apt-get install -y python3 ca-certificates zlib1g libpcre2-8-0 apt libapt-pkg6.0t64 perl-base libc6 libc-bin \
         libexpat1 libsqlite3-0 python3.12 python3.12-minimal libpython3.12-minimal libpython3.12-stdlib

@@ -54,7 +54,7 @@ ENV TOPIC_EMBEDDINGS_MODEL="all-mpnet-base-v2"
 RUN apt-get update && \
     apt-get install -y python3 ca-certificates zlib1g libpcre2-8-0 apt libapt-pkg6.0t64 perl-base libc6 libc-bin \
         libexpat1 libsqlite3-0 python3.12 python3.12-minimal libpython3.12-minimal libpython3.12-stdlib \
-        bsdutils libblkid1 libmount1 libsmartcols1 libuuid1 mount util-linux
+        bsdutils libblkid1 libmount1 libsmartcols1 libuuid1 mount util-linux libzstd1
 
 WORKDIR /app
 
